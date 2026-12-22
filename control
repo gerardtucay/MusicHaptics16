@@ -1,0 +1,9 @@
+Package: com.rad.musichaptics16
+Name: MusicHaptics16
+Version: 0.2.0
+Architecture: iphoneos-arm
+Description: Music-synced haptics for iPhone X, iOS 16
+Maintainer: Rad
+Author: Rad
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.0)
